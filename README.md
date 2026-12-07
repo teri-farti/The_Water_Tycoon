@@ -132,7 +132,7 @@ If you want to support development, here are my crypto addresses:
 
 ## Developer
 
-**teri-farti — tf_games**
+**teri-farti — tf_game**
 
 [![Planet Minecraft](https://img.shields.io/badge/Planet%20Minecraft-2ea44f?style=flat)](https://www.planetminecraft.com/project/the-water-tycoon/)
 [![Website](https://img.shields.io/badge/Website-000000?style=flat&logo=googlechrome&logoColor=white)](https://teri-farti.github.io/tf_game_page/)
